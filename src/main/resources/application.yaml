@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: koasApp
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/koas
+    username: root
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  server:
+    port: 8080
